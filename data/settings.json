@@ -1,0 +1,11 @@
+{
+  "focus_duration": 25,
+  "short_break_duration": 1,
+  "long_break_duration": 15,
+  "long_break_interval": 4,
+  "sound_enabled": true,
+  "theme": "auto",
+  "always_on_top": false,
+  "fullscreen": false,
+  "record_points": []
+}
